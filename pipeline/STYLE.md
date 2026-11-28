@@ -97,3 +97,8 @@
 - Kinds: `ready/partd2027/pkinds2.py` (title, photo, note, options, tag, deadline, twonums, people, range, fork, news label, outro). exec it last in scenes.py.
 - Always end with the `outro` end card (OUTRO = 8.0 → ~7.7 s): subscribe button click + "WATCH NEXT" frame for YouTube's end-screen elements.
 - Check Pixabay photos for scan artifacts at the edges (pillbox_2 had them) before using.
+
+## 2026-11-28 — Headline SLAMS (Mees: more headlines, crashing into each other, make people shocked)
+- `slam(phrase, bg, items=[...])` in ready/ma2026/mkinds.py: real headlines (verbatim, outlet + date on card) crash in one by one: scale-down, rotation, white flash, screen shake, impact SFX (scenes write sfx_times.json, mix.py reads it). 2–3 cards per slam, y = 250 / 490 / 730, w ≈ 1450 so older cards stay readable.
+- Big hero number can `hit=True` (flash + shake + impact on landing).
+- Verify every headline's exact wording/date with an agent first (wsj.com is blocked → use mirrors, say so). Never invent or paraphrase a headline.

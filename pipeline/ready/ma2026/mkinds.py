@@ -11,6 +11,12 @@ def k_bignum(img, t, dur, a):
     img.alpha_composite(l)
     if a.get("band") and t > a.get("db", 1.8): band(img, (W / 2, 860), a["band"], fit(a["band"], 52, 1600), t, a.get("db", 1.8), bgc=a.get("bandc", MARK), fg=(255, 255, 255) if a.get("bandc") == RED2 else INK2)
     src(img, a.get("src", ""))
+    if a.get("hit"):
+        since = t - (0.3 + a.get("cd", 1.2))
+        if 0 <= since < 0.09: img.alpha_composite(Image.new("RGBA", img.size, (255, 255, 255, int(130 * (1 - since / 0.09)))))
+        if 0 <= since < 0.35:
+            import random; rnd = random.Random(int(t * 1000)); sh = int((1 - since / 0.35) * 22)
+            cp = img.copy(); img.paste((0, 0, 0, 255), (0, 0, W, H)); img.paste(cp, (rnd.randint(-1, 1) * sh, rnd.randint(-1, 1) * sh))
 
 def k_bars(img, t, dur, a):
     """traditional Medicare = 100 vs MA = 114"""
@@ -155,3 +161,46 @@ def k_coders(img, t, dur, a):
     d.text((1560, 830), "1 icon = 20 coders", font=F(24, "Bold"), fill=GRY, anchor="rm")
     if t > 0.8: label(img, (W / 2, 140), "PLAN: AUDIT EVERY ELIGIBLE MA CONTRACT, EVERY PAYMENT YEAR", t, 0.8, bgc=RED2, size=34)
     src(img, "CMS press release, May 21, 2025")
+
+# ---------- headline SLAM: real headlines (verbatim) crash in one by one, with shake + flash + impact sfx ----------
+SFX_T = []   # absolute voice-clock times, written to sfx_times.json by scenes.py
+_hc = {}
+def _card_img(it, hlon):
+    k = (it["head"], hlon)
+    if k not in _hc:
+        c = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        headline_card(c, W / 2, H / 2, it.get("w", 1250), it["outlet"], it["date"], it["head"], 255, hl=it.get("hl") if hlon else None, t=99, dh=0)
+        _hc[k] = c.crop(c.getbbox())
+    return _hc[k]
+
+def k_slam(img, t, dur, a):
+    img.alpha_composite(Image.new("RGBA", img.size, (0, 0, 0, 105)))
+    items = a["items"]; ds = a.get("d", [0.15 + 0.85 * i for i in range(len(items))])
+    shake = 0.0
+    for i, it in enumerate(items):
+        dl = ds[i]
+        if t < dl: continue
+        q = clamp((t - dl) / 0.16); s = 1 + 1.3 * (1 - q) ** 2
+        card_ = _card_img(it, t > dl + 0.45)
+        if i < len(items) - 1 and any(t > x for x in ds[i + 1:]):   # older cards dim a bit
+            card_ = card_.copy(); card_.putalpha(Image.eval(card_.getchannel("A"), lambda v: int(v * 0.85)))
+        rot = it.get("rot", [-3, 2.5, -1.5, 3][i % 4])
+        c2 = card_.resize((int(card_.width * s), int(card_.height * s)), Image.BILINEAR).rotate(rot, resample=Image.BICUBIC, expand=True)
+        if q < 1: c2.putalpha(Image.eval(c2.getchannel("A"), lambda v, q=q: int(v * min(1, q * 2.5))))
+        cx = W / 2 + it.get("dx", [-150, 140, -60, 90][i % 4]); cy = it.get("y", 300 + i * 150)
+        img.alpha_composite(c2, (int(cx - c2.width / 2), int(cy - c2.height / 2)))
+        since = t - dl - 0.16
+        if 0 <= since < 0.35: shake = max(shake, (1 - since / 0.35) * 22)
+        if 0 <= since < 0.09: img.alpha_composite(Image.new("RGBA", img.size, (255, 255, 255, int(120 * (1 - since / 0.09)))))
+    if a.get("title"): label(img, (W / 2, 70), a["title"], t, 0, bgc=RED2, size=34)
+    if a.get("band") and t > a.get("db", 99): band(img, (W / 2, 900), a["band"], 56, t, a["db"], bgc=RED2, fg=(255, 255, 255))
+    ImageDraw.Draw(img).text((40, 1062), a.get("src", "Headlines quoted verbatim · outlet and date on each card"), font=F(22, "SemiBold"), fill=SOFT, anchor="ls", stroke_width=2, stroke_fill=(0, 0, 0))
+    if shake > 0.5:
+        import random; rnd = random.Random(int(t * 1000)); dx, dy = rnd.randint(-1, 1) * int(shake), rnd.randint(-1, 1) * int(shake * .7)
+        cp = img.copy(); img.paste((0, 0, 0, 255), (0, 0, W, H)); img.paste(cp, (dx, dy))
+
+def slam(phrase, bg, items, gap=0.85, d=None, **kw):
+    """scene helper: registers impact sfx times for each card"""
+    t0 = tw(phrase); ds = d or [0.15 + gap * i for i in range(len(items))]
+    for x in ds: SFX_T.append(t0 + x + 0.14)
+    sc(phrase, "slam", bg, items=items, d=ds, **kw)

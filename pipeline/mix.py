@@ -28,6 +28,8 @@ for s in S:
     if s[1] == "offer": im.append(t + 1.3)
     if s[1] == "bonus": im.append(t + 1.0)
     if s[1] == "checkmate": im.append(t + 0.9)
+if os.path.exists("sfx_times.json"):   # impacts requested by scenes (e.g. headline slams), times on the voice clock
+    import json as _j; im += [x + off for x in _j.load(open("sfx_times.json"))]
 twist = ch[len(ch) // 2] if ch else D / 2
 A = os.path.join(PIPE, "assets")
 inputs = ["-i", "video_noaudio.mp4", "-i", "voice.mp3", "-stream_loop", "2", "-i", music]
