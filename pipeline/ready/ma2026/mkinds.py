@@ -126,7 +126,7 @@ def k_check(img, t, dur, a):
         d.text((640, y), txt, font=F(fit(txt, 46, 780, "Bold"), "Bold"), fill=INK2 + (int(al * clamp(q)),), anchor="lm")
     if a.get("foot"): d.text((W / 2, 790 + oy), a["foot"], font=F(28, "Bold"), fill=GRY + (al,), anchor="mm")
     img.alpha_composite(l)
-    if a.get("band") and t > a.get("db", 9): band(img, (W / 2, 900), a["band"], 54, t, a["db"], bgc=RED2, fg=(255, 255, 255))
+    if a.get("band") and t > a.get("db", 9): band(img, (W / 2, a.get("by", 900)), a["band"], 54, t, a["db"], bgc=RED2, fg=(255, 255, 255))
     src(img, a.get("src", "KFF, Medicare Advantage in 2026 (Jun 2026)"))
 
 def k_scale(img, t, dur, a):
@@ -135,13 +135,13 @@ def k_scale(img, t, dur, a):
     d.rectangle([W / 2 - 8, 300, W / 2 + 8, 760], fill=(255, 255, 255, 255)); d.polygon([(W / 2 - 120, 780), (W / 2 + 120, 780), (W / 2, 730)], fill=(255, 255, 255, 255))
     lx, rx = W / 2 - 480, W / 2 + 480; ly, ry = 330 + tilt, 330 - tilt
     d.line([(lx, ly), (rx, ry)], fill=(255, 255, 255, 255), width=12)
-    for cx, cy, head, sub, col in [(lx, ly, "TAXPAYERS & PART B", "≈ $76B more (MedPAC)", RED2), (rx, ry, "MA MEMBERS", "extras + out-of-pocket cap", GRN2)]:
+    for cx, cy, head, sub, col in [(lx, ly) + tuple(a.get("L", ("TAXPAYERS & PART B", "≈ $76B more (MedPAC)"))) + (RED2,), (rx, ry) + tuple(a.get("R", ("MA MEMBERS", "extras + out-of-pocket cap"))) + (GRN2,)]:
         pcard(d, [cx - 260, cy + 40, cx + 260, cy + 230], 255, top=col)
         d.text((cx, cy + 115), head, font=F(fit(head, 46, 480)), fill=col + (255,), anchor="mm")
         d.text((cx, cy + 180), sub, font=F(fit(sub, 32, 480, "Bold"), "Bold"), fill=GRY + (255,), anchor="mm")
     img.alpha_composite(l)
     if t > 1.8: band(img, (W / 2, a.get("by", 880)), a.get("band", "WHO PAYS FOR THE DEAL?"), 60, t, 1.8)
-    src(img, "MedPAC Mar 2026 · KFF Jun 2026")
+    src(img, a.get("src", "MedPAC Mar 2026 · KFF Jun 2026"))
 
 def k_coders(img, t, dur, a):
     """CMS coders 40 -> ~2,000"""
