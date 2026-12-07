@@ -109,3 +109,4 @@
 - **Start with tension, not explanation** (owner): open with a 10–15 s cold open of the 2–3 most alarming lines (voice clips reused from later in the video, impact SFX), then the hook. Never open with a still thumbnail + number card.
 - Chapter cards "#N of 9" with a progress tracker; a comment prompt every ~2 minutes (birth year, yes/no).
 - Publish BEFORE the event (deadlines, January changes), not weeks after.
+- 2026-12-07 lesson: NEVER build a cold open by cutting voice clips on whisper word timestamps (they're approximate: first syllables got clipped, sentences started abruptly, "that" without context). Record a dedicated intro (≈700 credits) with complete sentences, splice at a detected silence, and start the voice 0.6 s after the video starts.

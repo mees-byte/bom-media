@@ -20,16 +20,15 @@ def tw(p):
     c = _cursor[0]; v = at(p); _cursor[0] = c; return v
 def rel(p, base): return tw(p) - base
 
-# ---------- cold open: tension first (3 voice clips from later in the video, owner 2026-12-07: "start met spanning, niet met uitleg") ----------
-SFX_T += [0.05, tw("Many people think the"), tw("That December 31st money")]
-sc("It's more than three", "title", PX("shocked2"), kicker="PART B, 2027", lines=[("MORE THAN 3× THE PREMIUM", WARN), ("BECAUSE OF YOUR 2025 INCOME", INK)], size=110)
-sc("Many people think the", "title", PX("worried"), lines=[("\"GONE FOREVER\"?", WARN)], size=170)
-sc("That December 31st money", "title", PX("nye31"), lines=[("DEC 31: NOT A BONUS", WARN), ("NOTHING IN JANUARY", GOLD)], size=130)
-SFX_T.append(tw("If you were born"))
+# ---------- cold open: tension first (owner 2026-12-07). Dedicated intro recording, no clipped sentences. ----------
+SFX_T += [0.05, tw("Some people will pay"), tw("And many people stop"), tw("It isn't.")]
+sc("In January, one group", "title", PX("nye31"), kicker="IN JANUARY", lines=[("ONE GROUP GETS", INK), ("NO PAYMENT AT ALL", WARN)], size=140)
+sc("Some people will pay", "title", PX("shocked2"), kicker="MEDICARE PART B, 2027", lines=[("MORE THAN 3× THE PREMIUM", WARN), ("BECAUSE OF 2025 INCOME", INK)], size=110)
+sc("And many people stop", "title", PX("worried"), kicker="WORKING WHILE ON SOCIAL SECURITY", lines=[("\"GONE FOREVER\"?", WARN)], size=170)
+sc("It isn't.", "title", PX("worried2"), lines=[("IT ISN'T.", GOLD)], size=220)
 # ---------- hook ----------
 sc("If you were born", "title", PX("shocked"), kicker="BORN IN 1960 OR EARLIER?", lines=[("YOUR JANUARY CHECK", INK), ("IS ABOUT TO CHANGE", GOLD)], size=120)
-sc("Most of it is", "title", PX("worried"), lines=[("ONE GROUP GETS", INK), ("NOTHING IN JANUARY", WARN)], size=130)
-sc("There are 9 changes", "title", PX("nye31"), kicker="JANUARY 2027", lines=[("9 CHANGES", GOLD), ("#7: THE COSTLY MISTAKE", WARN)], size=130)
+sc("There are nine changes", "title", PX("cake"), kicker="JANUARY 2027", lines=[("9 CHANGES", GOLD), ("#7: THE COSTLY MISTAKE", WARN)], size=130)
 sc("Before we start, tell", "title", PX("couple3"), kicker="TELL ME IN THE COMMENTS ↓", lines=[("YOUR BIRTH YEAR?", GOLD)], size=150)
 
 # ---------- 1 raise ----------
