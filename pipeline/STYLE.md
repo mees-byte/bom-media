@@ -102,3 +102,10 @@
 - `slam(phrase, bg, items=[...])` in ready/ma2026/mkinds.py: real headlines (verbatim, outlet + date on card) crash in one by one: scale-down, rotation, white flash, screen shake, impact SFX (scenes write sfx_times.json, mix.py reads it). 2–3 cards per slam, y = 250 / 490 / 730, w ≈ 1450 so older cards stay readable.
 - Big hero number can `hit=True` (flash + shake + impact on landing).
 - Verify every headline's exact wording/date with an agent first (wsj.com is blocked → use mirrors, say so). Never invent or paraphrase a headline.
+
+## 2026-12-07 — New format (vidIQ analysis + outliers in our niche)
+- Weekly: **Mon = 1 long video (~13 min)**, **Wed + Fri = 2 short videos (~3 min) cut from the long one** (0 extra credits), all via Metricool. Credits: Creator plan 150k/month; a 13-min voice ≈ 14.5k credits.
+- Winners in our niche (small channels, 100k–650k views) are 12–14 min, title = viewer identity + "just changed" + "your January check" + a loser group. Pure list titles ("7 changes…") flop.
+- **Start with tension, not explanation** (owner): open with a 10–15 s cold open of the 2–3 most alarming lines (voice clips reused from later in the video, impact SFX), then the hook. Never open with a still thumbnail + number card.
+- Chapter cards "#N of 9" with a progress tracker; a comment prompt every ~2 minutes (birth year, yes/no).
+- Publish BEFORE the event (deadlines, January changes), not weeks after.
