@@ -13,12 +13,13 @@ S = [l.split() for l in lst.strip().splitlines()]
 run(["ffmpeg", "-y", "-v", "error", "-loop", "1", "-framerate", "30", "-i", thumb, "-vf",
      "scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,format=yuv420p,trim=duration=1.0",
      "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", "-r", "30", "scenes/intro.mp4"])
+INTRO = float(os.environ.get("INTRO", "1.0"))   # 0 = no still-thumbnail intro (STYLE 2026-12-07: open with tension)
 with open("concat_full.txt", "w") as f:
-    f.write("file 'scenes/intro.mp4'\n")
+    if INTRO > 0: f.write("file 'scenes/intro.mp4'\n")
     for i in range(len(S)): f.write(f"file 'scenes/s{i:03d}.mp4'\n")
 run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", "concat_full.txt", "-c", "copy", "video_noaudio.mp4"])
 D = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", "video_noaudio.mp4"], capture_output=True, text=True).stdout)
-off = 1.0
+off = INTRO
 ch = [float(s[2]) + off for s in S if s[1] == "chapter"]
 cuts = [float(s[2]) + off for s in S if s[1] != "chapter"][1:]
 im = []
@@ -33,7 +34,7 @@ if os.path.exists("sfx_times.json"):   # impacts requested by scenes (e.g. headl
 twist = ch[len(ch) // 2] if ch else D / 2
 A = os.path.join(PIPE, "assets")
 inputs = ["-i", "video_noaudio.mp4", "-i", "voice.mp3", "-stream_loop", "2", "-i", music]
-fc = [f"[1:a]adelay=1000|1000,apad=whole_dur={D},asplit=2[v][vsc]",
+fc = [f"[1:a]adelay={int(INTRO*1000)}|{int(INTRO*1000)},apad=whole_dur={D},asplit=2[v][vsc]",
       f"[2:a]atrim=0:{D},volume=0.24,volume='if(between(t,{twist-0.2},{twist+2.2}),0.15,1)':eval=frame,afade=t=in:d=0.5,afade=t=out:st={D-3}:d=3[m0]",
       "[m0][vsc]sidechaincompress=threshold=0.04:ratio=6:attack=20:release=400[m]"]
 mix = []; k = 3
