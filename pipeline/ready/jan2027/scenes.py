@@ -22,7 +22,7 @@ def rel(p, base): return tw(p) - base
 
 # ---------- cold open: tension first (3 voice clips from later in the video, owner 2026-12-07: "start met spanning, niet met uitleg") ----------
 SFX_T += [0.05, tw("Many people think the"), tw("That December 31st money")]
-sc("It's more than three", "title", PX("shocked2"), kicker="PART B, 2027", lines=[("3× THE PREMIUM", WARN), ("BECAUSE OF 2 YEARS AGO", INK)], size=130)
+sc("It's more than three", "title", PX("shocked2"), kicker="PART B, 2027", lines=[("MORE THAN 3× THE PREMIUM", WARN), ("BECAUSE OF YOUR 2025 INCOME", INK)], size=110)
 sc("Many people think the", "title", PX("worried"), lines=[("\"GONE FOREVER\"?", WARN)], size=170)
 sc("That December 31st money", "title", PX("nye31"), lines=[("DEC 31: NOT A BONUS", WARN), ("NOTHING IN JANUARY", GOLD)], size=130)
 SFX_T.append(tw("If you were born"))
@@ -51,7 +51,7 @@ sc("Change number 2. The", "chap", PX("hands"), n=2, title="THE BILL THAT COMES 
 sc("If you're on Medicare,", "note", PX("hands"), kicker="PART B STANDARD PREMIUM, MONTHLY", big="$202.90 → $209.40", lines=["+$6.50 a month in 2027", "Usually deducted from your Social Security"], src="CMS · Federal Register 2026-23601", bcol=WARN)
 sc("So if you get", "bignum", PX("wallet"), kicker="AVERAGE RAISE AFTER THE PART B INCREASE (STANDARD PREMIUM)", val=68.5, fmt="+${:.2f}", unit="", cd=0.8, sub="$75 − $6.50 · your own numbers will differ", src="SSA fact sheet · CMS")
 sc("And the Part B deductible", "note", PX("pills"), kicker="PART B DEDUCTIBLE, 2027", big="$292", lines=["You pay this first for covered Part B care"], src="CMS · Federal Register 2026-23601", bcol=INK)
-sc("There's also a rule", "note", PX("check"), kicker="HOLD HARMLESS", big="CAN'T SHRINK YOUR CHECK", lines=["Protects your check from going down", "Doesn't protect your raise"], src="SSA · CMS", bcol=TEAL)
+sc("There's also a rule", "note", PX("check"), kicker="HOLD HARMLESS", big="USUALLY CAN'T SHRINK YOUR CHECK", lines=["Protects your check from going down", "Doesn't protect your raise"], src="SSA · CMS", bcol=TEAL)
 sc("$6.50 a month doesn't", "title", PX("shocked2"), lines=[("FOR SOME PEOPLE:", INK), ("MORE THAN 3× THE PREMIUM", WARN)], size=110)
 
 # ---------- 3 IRMAA ----------
@@ -89,7 +89,7 @@ sc("Group one, people who", "cal", PX("check"), ym=(2026, 12), hl=[(1, RED2, rel
 _g2 = tw("Group two, people who")
 sc("Group two, people who", "cal", PX("mailbox"), ym=(2026, 12), hl=[(3, (30, 60, 120), rel("They're normally paid", _g2)), (31, RED2, rel("should also arrive", _g2))],
    legend=[("GROUP 2|started before May 1997, or SS + SSI", (30, 60, 120), 0.6), ("Dec 3 + Dec 31*|*expected under SSA's rules", RED2, rel("should also arrive", _g2))],
-   band="JAN 3 = SUNDAY · JAN 1 = HOLIDAY → DEC 31", db=rel("January 3rd, 2027", _g2), src="SSA FAQ KA-02531 (weekend/holiday rule) · Kiplinger 2027 schedule")
+   band="JAN 3 = SUNDAY · JAN 1 = HOLIDAY → EXPECTED DEC 31", db=rel("January 3rd, 2027", _g2), src="SSA FAQ KA-02531 (weekend/holiday rule) · Kiplinger 2027 schedule")
 sc("So these people get", "title", PX("pocket"), lines=[("2 PAYMENTS IN DECEMBER", INK), ("NONE IN JANUARY", WARN)], size=120)
 sc("And this is where", "doc", PX("check"), head="SOCIAL SECURITY · ON TWO SSI PAYMENTS IN ONE MONTH",
    quote="\"It does not mean that you are receiving a duplicate payment.\" \"You will not get an SSI payment in January because you received it in December.\"",
@@ -141,7 +141,7 @@ sc("And one bonus change", "note", PX("cashier"), kicker="BONUS · STILL WORKING
 # ---------- recap ----------
 _r = tw("So, let's put it")
 sc("So, let's put it", "table", PX("nye31"), title="JANUARY 2027 · THE 9 CHANGES (1–5)", rows=[("1 · COLA raise", "+3.6%", rel("A 3.6% raise", _r), False), ("2 · Part B premium", "$209.40", rel("A Part B premium", _r), False),
-   ("3 · IRMAA, based on 2025 income", "SSA-44", rel("IRMAA, based on", _r), False), ("4 · Payment dates", "Jan 13 / 20 / 27", rel("Payment dates on", _r), False), ("5 · SSI & pre-May-1997", "Paid Dec 31", rel("For SSI and", _r), True)], src="SSA · CMS")
+   ("3 · IRMAA, based on 2025 income", "SSA-44", rel("IRMAA, based on", _r), False), ("4 · Payment dates", "Jan 13 / 20 / 27", rel("Payment dates on", _r), False), ("5 · SSI, SS+SSI & pre-May-1997", "Paid Dec 31", rel("For SSI and", _r), True)], src="SSA · CMS")
 _r2 = tw("Full retirement age 67 for")
 sc("Full retirement age 67 for", "table", PX("nye31"), title="JANUARY 2027 · THE 9 CHANGES (6–9)", rows=[("6 · Born in 1960", "FRA 67", 0.2, False), ("7 · Earnings limit", "Delay, not a loss", rel("The earnings limit", _r2), True),
    ("8 · Part D out-of-pocket cap", "$2,400", rel("A $2,400 cap", _r2), False), ("9 · SSI", "$1,029", rel("A higher SSI", _r2), False)], src="SSA · CMS · KFF")
