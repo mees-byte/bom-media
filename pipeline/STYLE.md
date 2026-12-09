@@ -114,3 +114,5 @@
 - 2026-12-07 (owner): the Wed/Fri cuts must NOT start with the chapter line ("Change number 3…"); cut from the first content scene, overlay a red "FULL VIDEO — LINK IN THE DESCRIPTION" tag over the first 7 s, and put the full-video link in the description. No still-thumbnail second at the start (mix.py INTRO=0) on long videos that open with tension.
 
 - 2026-12-07 lesson: Metricool uploaded the 95 MB / 13-min video to YouTube 3x (17:22, 17:35 broken, 17:58) — it kept retrying while YouTube had already accepted the file. Small (<40 MB) videos never had this. Long videos: Mees uploads them himself in Studio (or keep the file well under 50 MB); after every Metricool upload check vidIQ for duplicates.
+
+- 2026-12-09: thumbnails with a realistic look win over the old B&W/HDR Pixabay style. Workflow: Mees makes a text-free photo in ChatGPT (man/woman reading a letter, right 55%, calm left side), we add our own text layer (thumb_wed_gpt.py). Fetch via the share link og:image (1200x630, crop 41..1158 for the side bars).
