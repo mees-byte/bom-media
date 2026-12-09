@@ -90,3 +90,4 @@ Files on the `media` branch. Status: queued → sent (set by the daily task).
 | 2026-12-07 | Mon 7 Dec 18/20/22 (owner, Studio) | 3 Shorts: cold open 1.0+29 · no January payment 335.4+41 · earnings mistake 541.78+42.5 | jan2027 | — | 0 credits |
 | 2026-12-07 | Jan 2027 long video live: youtu.be/88CW61WuoA0. Metricool double-uploaded (duplicate zunHDI5_oc0, Mees told to delete). Wed/Fri cuts link the watch URL. |
 | 2026-12-08 | Mees kept BDUzYiNQpMw (deleted 88CW61WuoA0 + zunHDI5_oc0); Wed/Fri posts + Shorts text relinked. |
+| 2026-12-09 | Wed+Fri cuts v3: 2-frame chapter flash removed, FULL VIDEO tag again mid-video, end card with long-video thumbnail + "link in description"; link moved to top of description; Wed thumb = ChatGPT photo v3. |
