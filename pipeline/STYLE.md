@@ -116,3 +116,5 @@
 - 2026-12-07 lesson: Metricool uploaded the 95 MB / 13-min video to YouTube 3x (17:22, 17:35 broken, 17:58) — it kept retrying while YouTube had already accepted the file. Small (<40 MB) videos never had this. Long videos: Mees uploads them himself in Studio (or keep the file well under 50 MB); after every Metricool upload check vidIQ for duplicates.
 
 - 2026-12-09: thumbnails with a realistic look win over the old B&W/HDR Pixabay style. Workflow: Mees makes a text-free photo in ChatGPT (man/woman reading a letter, right 55%, calm left side), we add our own text layer (thumb_wed_gpt.py). Fetch via the share link og:image (1200x630, crop 41..1158 for the side bars).
+
+- 2026-12-11: No PIXABAY_KEY in this session; used existing Pixabay photos from earlier work dirs + Wikimedia Commons (CC0/PD/CC BY) via commons_search.py. Long videos: compress to <45 MB before Metricool (Dec 7 triple-upload lesson). Shorts: never start on a chapter/reason card; avoid % in shorts.py hook text (ffmpeg drawtext drops it).

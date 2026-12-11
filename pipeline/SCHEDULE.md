@@ -92,3 +92,4 @@ Files on the `media` branch. Status: queued → sent (set by the daily task).
 | 2026-12-08 | Mees kept BDUzYiNQpMw (deleted 88CW61WuoA0 + zunHDI5_oc0); Wed/Fri posts + Shorts text relinked. |
 | 2026-12-09 | Wed+Fri cuts v3: 2-frame chapter flash removed, FULL VIDEO tag again mid-video, end card with long-video thumbnail + "link in description"; link moved to top of description; Wed thumb = ChatGPT photo v3. |
 | 2026-12-09 | IRMAA cut live once: youtu.be/tZKDC6JxO_w (17:08). No duplicate. End screen to be set by Mees in Studio. |
+| 2026-12-11 | 17:00 long "Netanyahu Is Out. What Israel's New Leader Means for Your Wallet" (6:44, 42 MB compressed to avoid Metricool retries) · 20:00 Short earnings limit · Sat/Sun 17:00 Shorts (raise 3.6%, aid cost). Off-niche topic chosen by Mees; kept neutral, fact-checked by subagent (1 error fixed). |
