@@ -91,8 +91,11 @@ def photo_base(name, mode):
         im = im.resize((int(im.width * sc_) + 1, int(im.height * sc_) + 1), Image.LANCZOS)
         im = im.crop(((im.width - bw) // 2, (im.height - bh) // 2, (im.width - bw) // 2 + bw, (im.height - bh) // 2 + bh))
         im = ImageEnhance.Contrast(im).enhance(1.15)
-        im = ImageEnhance.Color(im).enhance({"bright": 1.1, "mid": 0.95}.get(mode, 0.75))
+        im = ImageEnhance.Color(im).enhance({"bright": 1.1, "mid": 0.95, "sharp": 1.08}.get(mode, 0.75))
         im = im.filter(ImageFilter.UnsharpMask(radius=2, percent=60, threshold=2))
+        if mode == "sharp":   # 2026-12-11 owner: sharper, no blur, light darkening only
+            im = im.filter(ImageFilter.UnsharpMask(radius=1.5, percent=80, threshold=2))
+            im = Image.blend(im, Image.new("RGB", im.size, (10, 10, 14)), 0.34)
         if mode == "mid":
             im = im.filter(ImageFilter.GaussianBlur(1.2))
             im = Image.blend(im, Image.new("RGB", im.size, (10, 10, 14)), 0.42)
@@ -132,8 +135,8 @@ def broll_bg(name, t, dim=0.40):
 def bg_scene(name, T, t, dur):
     if name.startswith("br:"):
         return broll_bg(name[3:], t)
-    if name.startswith("px:") or name.startswith("pxb:") or name.startswith("pxm:"):
-        mode = {"pxb": "bright", "pxm": "mid"}.get(name.split(":")[0], "dark")
+    if name.startswith("px:") or name.startswith("pxb:") or name.startswith("pxm:") or name.startswith("pxs:"):
+        mode = {"pxb": "bright", "pxm": "mid", "pxs": "sharp"}.get(name.split(":")[0], "dark")
         b = photo_base(name.split(":", 1)[1], mode)
         p = clamp(t / max(dur, 0.1))
         z = 1.0 + 0.10 * p                         # slow Ken Burns push-in

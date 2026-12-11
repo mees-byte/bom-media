@@ -118,3 +118,5 @@
 - 2026-12-09: thumbnails with a realistic look win over the old B&W/HDR Pixabay style. Workflow: Mees makes a text-free photo in ChatGPT (man/woman reading a letter, right 55%, calm left side), we add our own text layer (thumb_wed_gpt.py). Fetch via the share link og:image (1200x630, crop 41..1158 for the side bars).
 
 - 2026-12-11: No PIXABAY_KEY in this session; used existing Pixabay photos from earlier work dirs + Wikimedia Commons (CC0/PD/CC BY) via commons_search.py. Long videos: compress to <45 MB before Metricool (Dec 7 triple-upload lesson). Shorts: never start on a chapter/reason card; avoid % in shorts.py hook text (ffmpeg drawtext drops it).
+
+- 2026-12-11: Owner: "ik zie telkens dezelfde visuals, maak het scherper". Every video needs its OWN topic photos (flags, buildings, the actual places/objects; Wikimedia Commons search via commons_search.py when Pixabay has nothing), never the stock pile from earlier videos. New photo mode pxs: (sharp, no blur, 34% darkening) in render.py — use it as the default instead of pxm:.
