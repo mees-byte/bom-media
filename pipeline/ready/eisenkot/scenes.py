@@ -47,15 +47,15 @@ sc("He was born in", "timeline", PX("golani"), title="GADI EISENKOT · PART 1", 
 _d = tw("His name is also")
 sc("His name is also", "scale", PX("flag_tangle"), L=("SUPPORTERS", "\"deterrence\""), R=("CRITICS", "\"collective punishment\""), band="THE DAHIYA DOCTRINE", src="Wikipedia: Dahiya doctrine")
 sc("Either way, this is", "title", PX("golani"), lines=[("NOT KNOWN FOR", INK), ("BEING SOFT", WARN)], size=150)
-_c = tw("Then came October 7,")
-sc("Then came October 7,", "timeline", PX("flag"), title="GADI EISENKOT · PART 2", items=[("OCT 2023", "Joins Netanyahu's war cabinet", rel("Eisenkot joined Netanyahu's", _c), False), ("DEC 2023", "Son Gal, 25, killed in Gaza", rel("Two months later,", _c), True),
+_c = tw("Then came October 7th,")
+sc("Then came October 7th,", "timeline", PX("flag"), title="GADI EISENKOT · PART 2", items=[("OCT 2023", "Joins Netanyahu's war cabinet", rel("Eisenkot joined Netanyahu's", _c), False), ("DEC 2023", "Son Gal, 25, killed in Gaza", rel("Two months later,", _c), True),
    ("JUN 2024", "Walks out, accuses Netanyahu of politics", rel("In June 2024,", _c), False), ("SEP 2025", "Starts his own party: Yashar", rel("In September 2025,", _c), False)], src="Wikipedia · AP")
 
 # ---------- how he got the job ----------
 sc("Now, how did he", "title", PX("plenum2"), lines=[("HOW DID HE", INK), ("GET THE JOB?", GOLD)], size=150)
 sc("Israel held an election", "note", PX("plenum4"), kicker="ELECTION · OCTOBER 27, 2026", big="NO MAJORITY", lines=["120 seats · 61 needed to govern", "Early November: Eisenkot asked to form a government"], src="AP · Wikipedia", bcol=WARN)
-_v = tw("On Thursday, December 10,")
-sc("On Thursday, December 10,", "vote", PX("plenum5"), band="ISRAEL'S 15TH PRIME MINISTER", db=rel("Eisenkot became Israel's", _v))
+_v = tw("On Thursday, December 10th,")
+sc("On Thursday, December 10th,", "vote", PX("plenum5"), band="ISRAEL'S 15TH PRIME MINISTER", db=rel("Eisenkot became Israel's", _v))
 sc("But here's the part", "title", PX("plenum2"), kicker="THE PART THAT MATTERS", lines=[("A MINORITY", INK), ("GOVERNMENT", WARN)], size=150)
 _s = tw("It survives because an")
 sc("It survives because an", "check", PX("plenum4"), title="WHAT KEEPS IT ALIVE", items=[("Arab-led party backs it from outside", 0.4), ("Last-minute deal with ultra-Orthodox party", rel("and because of", _s))], src="Times of Israel · AP, Dec 10, 2026")
