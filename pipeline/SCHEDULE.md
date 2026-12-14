@@ -97,3 +97,4 @@ Files on the `media` branch. Status: queued → sent (set by the daily task).
 | 2026-12-12 | Mees took 93gkOjDk5Vs offline (robotic voice). Voice-A version scheduled Sat 17:00 (Metricool uuid -857005509707413778). Sat Short moved to 20:00; both Shorts link to channel until long is live. |
 | 2026-12-12 | Voice-A long LIVE once: youtu.be/APtyRzhsJhA (7:16, 17:07). Sat 20:00 + Sun 17:00 Shorts relinked to it. |
 | 2026-12-14 | 17:00 long "South Korea's President Says Buy. His Market Just Crashed 44%. Is Your 401(k) Next?" (5:17, voice A raw v4, fact-checked) + Shorts Mon 20:00 / Tue 17:00 / Wed 17:00. Weekly plan now: 1 long + 3 vertical Shorts (horizontal cuts dropped). |
+| 2026-12-14 | Korea video + 3 Shorts replaced in Metricool with NO-MUSIC versions (owner: music caused the noise). |
