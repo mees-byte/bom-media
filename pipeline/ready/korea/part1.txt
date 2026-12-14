@@ -1,0 +1,19 @@
+[intense] [crisp] The president of South Korea just went on American television and told the world, in translation, "This may be the cheapest moment to buy Korean stocks."
+[dramatically] What that quote doesn't tell you: his country's stock market is now forty-four percent below its record. That record was set less than six months ago.
+[intense] And in the days between when he recorded that interview and when it aired, Wall Street had its own scare. The Dow fell three percent in a single day. Nvidia fell five and a half.
+[confident] If you have a 401(k), an IRA, or any index fund, this is not a story about Korea. It's a story about you. Let me show you what happened, step by step, with the real numbers.
+
+[confident] First, the rise.
+Artificial intelligence needs memory chips. And two Korean companies make a huge share of them: Samsung Electronics and SK hynix.
+On June twenty-second, the KOSPI, Korea's main stock index, closed at a record nine thousand one hundred fourteen. It had climbed more than one hundred sixteen percent since January.
+[curious] It was the best-performing stock market in the world. Ordinary Koreans piled in. Many borrowed money to do it. Margin debt, money borrowed from brokers to buy stocks, hit a record in June.
+
+[dramatically] Then it broke.
+In a matter of weeks this summer, an estimated two trillion dollars or more in market value disappeared. Trading was halted again and again: seven market-wide circuit breakers this year alone.
+[intense] And here's the part that should scare anyone who invests with borrowed money. Around one point two million Korean retail accounts got margin calls. That means: put in more cash right now, or your broker sells your stocks for you, often at the worst possible moment.
+Last Friday, the index closed at five thousand sixty-four. Forty-four percent below that June record.
+
+[confident] So what went wrong?
+One word: concentration. The Korean market had become a giant bet on two chip companies. When the AI story wobbled, there was nowhere to hide.
+[curious] Now hold that thought. Because the American market looks more like that than most people realize.
+
