@@ -39,21 +39,14 @@ fc = [f"[1:a]adelay={int(INTRO*1000)}|{int(INTRO*1000)},apad=whole_dur={D},aspli
       "[m0][vsc]sidechaincompress=threshold=0.04:ratio=6:attack=20:release=400[m]"]
 mix = []; k = 3
 # no whoosh on cuts/chapters (owner request 2026-11-04); only impacts on big numbers
-for t, vol, f in [(x, float(os.environ.get("IMPACT_VOL", "0.22")), "impact") for x in im]:
+for t, vol, f in [(x, 0.45, "impact") for x in im]:
     inputs += ["-i", os.path.join(A, f + ".mp3")]
     ms = max(0, int(t * 1000 - (200 if f == "whoosh" else 0)))
     fc.append(f"[{k}:a]volume={vol},adelay={ms}|{ms}[x{k}]"); mix.append(f"[x{k}]"); k += 1
 if os.path.exists("sfx.wav") and os.environ.get("SFX", "1") != "0":   # light attention SFX from pipeline/sfx.py
     inputs += ["-i", "sfx.wav"]
     fc.append(f"[{k}:a]volume={os.environ.get('SFX_VOL', '0.55')},apad=whole_dur={D}[x{k}]"); mix.append(f"[x{k}]"); k += 1
-# 2026-12-14: the old chain (dynamic loudnorm + 2 dB + alimiter) clipped the mix (peaks >0 dBFS, ~78k limited samples)
-# = the "ruis"/distortion the owner heard. Now: plain mix -> measure -> ONE linear gain to -14 LUFS, capped at -1.5 dBTP.
-fc.append("[v][m]" + "".join(mix) + f"amix=inputs={2+len(mix)}:normalize=0:duration=first[a]")
-run(["ffmpeg", "-y", "-v", "error"] + inputs + ["-filter_complex", ";".join(fc), "-map", "[a]", "-c:a", "pcm_f32le", "-ar", "48000", "mix_raw.wav"])
-import json as _js
-m = subprocess.run(["ffmpeg", "-hide_banner", "-i", "mix_raw.wav", "-af", "loudnorm=I=-14:TP=-1.5:print_format=json", "-f", "null", "-"], capture_output=True, text=True).stderr
-j = _js.loads(m[m.rindex("{"):m.rindex("}") + 1]); gain = -14.5 - float(j["input_i"])   # linear gain to -14.5 LUFS; rare peaks caught by a transparent safety limiter
-print("mix I", j["input_i"], "TP", j["input_tp"], "-> gain", round(gain, 2), "dB")
-run(["ffmpeg", "-y", "-v", "error", "-i", "video_noaudio.mp4", "-i", "mix_raw.wav", "-filter_complex", f"[1:a]volume={gain:.2f}dB,alimiter=limit=0.84:attack=1:release=60:level=false[a]", "-map", "0:v", "-map", "[a]", "-c:v", "copy",
-     "-c:a", "aac", "-b:a", "256k", "-ar", "48000", "-shortest", "-movflags", "+faststart", "VIDEO.mp4"])
+fc.append("[v][m]" + "".join(mix) + f"amix=inputs={2+len(mix)}:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5:LRA=11,volume=2dB,alimiter=limit=0.89[a]")
+run(["ffmpeg", "-y", "-v", "error"] + inputs + ["-filter_complex", ";".join(fc), "-map", "0:v", "-map", "[a]", "-c:v", "copy",
+     "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-shortest", "-movflags", "+faststart", "VIDEO.mp4"])
 print("VIDEO.mp4", D, "s; chapters at", [round(c) for c in ch])
