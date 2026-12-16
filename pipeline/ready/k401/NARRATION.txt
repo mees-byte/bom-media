@@ -1,0 +1,71 @@
+[urgent] Imagine needing your retirement money this week. A medical bill. A required withdrawal before December 31st. You log in... and the website is gone.
+
+For up to 11.3 million Americans, that wasn't imagination. For twelve days this month, they could not see their 401(k), could not move it, and could not take money out.
+
+And while they were locked out, Washington made it easier for employers to add private equity, private credit, even crypto to a 401(k). Including the kind of fund most savers never pick themselves.
+
+Two things just happened that could affect your retirement account. Nobody asked you about either one. Here's what happened, what's still unknown, and what both sides say.
+
+It started on December 2nd. Principal Financial Group, one of the biggest retirement companies in the country, spotted what it called "suspicious activity" in its systems. The next day, it took customer websites offline, "out of an abundance of caution."
+
+Principal runs about 42,000 workplace retirement plans. Its own annual report puts the number of people in them at up to 11.3 million.
+
+Days passed. Then a week. Big employers filed notices with the SEC about a 401(k) blackout. American Express. Darden Restaurants. Stanley Black and Decker. McCormick.
+
+Principal's stock fell nearly 9% in a single day. At least one class-action lawsuit was filed. And the Labor Department confirmed it has an open investigation.
+
+On Monday evening, December 14th, after twelve days, customers could finally log in again. Principal's CEO, Deanna Strable, wrote to customers: "Your retirement savings are secure and remain invested."
+
+But here's what we still don't know. Principal has not said what the suspicious activity was. It has not said whether it was ransomware. And it says it will contact people if it finds their personal information was affected. So that question is still open.
+
+Is your 401(k) or IRA with Principal? Yes or no, in the comments.
+
+You might think, not my company, not my problem. But think about what those twelve days meant. Your money was invested the whole time. It went up and down with the market. You just couldn't touch it.
+
+For many retirees, December 31st is the deadline for this year's required minimum distribution. Miss it, and the IRS can charge a penalty. Kiplinger told affected savers to contact Principal right away, and to document every attempt.
+
+And this is what worries security experts. A professor at Iowa State told Fortune: "Even the best companies are going to be potentially facing something like this."
+
+So what can you do today? This is not investment advice. These are basic safety steps that Kiplinger and others recommend.
+
+One. Log in and check your balance, your recent transactions, and your contact details.
+Two. Turn on two-factor authentication and account alerts.
+Three. Use a password for your retirement account that you use nowhere else.
+And four. Watch for scammers. Legitimate firms won't ask for your password, your Social Security number, or a verification code to "restore access."
+Now, the second story. And this one is far more controversial.
+
+On December 8th, the Labor Department finalized a rule with a dry name: "Fiduciary Duties in Selecting Designated Investment Alternatives." What it does is not dry at all.
+
+It gives employers a legal safe harbor to add alternative assets to 401(k) plans. Private equity. Private credit. Real estate. And cryptocurrency.
+
+Employers don't have to add any of it. But if they do, and they follow a six-factor checklist, performance, fees, liquidity, valuation, benchmarks, and complexity, they get legal protection.
+
+Here's the part most people miss. This also covers target-date funds. That's the default fund your plan puts you in when you never pick anything. According to Vanguard, nearly 70% of its plan participants already have their money in a professionally managed option like that.
+
+So private equity could end up in your account without you ever making a choice. 24/7 Wall St. put it bluntly in a headline: "Most will never be asked if they want private equity."
+
+The rule takes effect 65 days after it was published on December 10th. That's mid-February.
+
+Meanwhile, in early December, days before the rule was finalized, Bitcoin dropped below 42,000 dollars. Its record, in October 2025, was 126,080 dollars. That's a drop of about two-thirds.
+
+And there's the fight over the comments. Before the rule was final, the department received more than 47,000 public comments. Bloomberg reported that nearly 12,000 comments supporting the rule may have been manufactured. Some of the people listed as authors said they never wrote them. One had died five months before the comment was recorded. Two senators pressed the department for answers, and other lawmakers called for an investigation.
+
+So who's right? Here's the honest case on both sides.
+
+Supporters, including the Labor Department and the fund industry, say pensions and wealthy investors have had access to private markets for decades, and ordinary workers deserve the same chance. The Investment Company Institute says its modeling found that adding private assets produced a higher median retirement balance than public markets alone.
+
+Critics, including the CFA Institute and several members of Congress, say access is not the same as better results. Private investments are harder to value, harder to sell, and generally cost more than index funds. Even Vestwell's CEO told InvestmentNews: "The fees have to come down."
+
+Crypto has also been especially volatile this year.
+
+So here's what to watch, without telling you what to buy.
+
+First. If you're in a target-date fund, read its fact sheet once a year. Look for new words like "private markets" or "alternatives," and compare the expense ratio to last year's.
+
+Second. You can ask your HR department one simple question: are you adding alternative assets to our plan?
+
+And third. If your money is still in an old employer's plan, know who holds it, and how you'd reach them if their website went dark for twelve days.
+
+Two stories. One lesson. It's your money, and it pays to know who's making decisions about it.
+
+So, should private equity and crypto be allowed in 401(k) default funds? Tell me yes or no in the comments.

@@ -100,3 +100,5 @@ Files on the `media` branch. Status: queued → sent (set by the daily task).
 | 2026-12-14 | Korea video + 3 Shorts replaced in Metricool with NO-MUSIC versions (owner: music caused the noise). |
 
 - 2026-12-14 17:45: Korea long video live once: MJcRfAIi2aQ (5:18, public, denoised v6 audio, thumbnail v2). 3 Korea Shorts relinked to https://www.youtube.com/watch?v=MJcRfAIi2aQ (Metricool ids 468039397 Mon 20:00, 468039426 Tue 17:00, 468039441 Wed 17:00).
+
+- 2026-12-16: 401(k) lockout + crypto rule video (7:08, denoised voice filter D, no music/SFX) scheduled Wed 17:00 (Metricool uuid 4462437352958738523). Shorts: lockout Wed 20:00 (uuid -6424208037263687536), crypto/PE Thu 17:00 (uuid -1622418617595182013). Media commit a5aef7f. Relink Shorts to the watch URL after 17:00.

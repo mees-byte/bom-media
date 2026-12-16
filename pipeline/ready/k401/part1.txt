@@ -1,0 +1,34 @@
+[urgent] Imagine needing your retirement money this week. A medical bill. A required withdrawal before December 31st. You log in... and the website is gone.
+
+For up to 11.3 million Americans, that wasn't imagination. For twelve days this month, they could not see their 401(k), could not move it, and could not take money out.
+
+And while they were locked out, Washington made it easier for employers to add private equity, private credit, even crypto to a 401(k). Including the kind of fund most savers never pick themselves.
+
+Two things just happened that could affect your retirement account. Nobody asked you about either one. Here's what happened, what's still unknown, and what both sides say.
+
+It started on December 2nd. Principal Financial Group, one of the biggest retirement companies in the country, spotted what it called "suspicious activity" in its systems. The next day, it took customer websites offline, "out of an abundance of caution."
+
+Principal runs about 42,000 workplace retirement plans. Its own annual report puts the number of people in them at up to 11.3 million.
+
+Days passed. Then a week. Big employers filed notices with the SEC about a 401(k) blackout. American Express. Darden Restaurants. Stanley Black and Decker. McCormick.
+
+Principal's stock fell nearly 9% in a single day. At least one class-action lawsuit was filed. And the Labor Department confirmed it has an open investigation.
+
+On Monday evening, December 14th, after twelve days, customers could finally log in again. Principal's CEO, Deanna Strable, wrote to customers: "Your retirement savings are secure and remain invested."
+
+But here's what we still don't know. Principal has not said what the suspicious activity was. It has not said whether it was ransomware. And it says it will contact people if it finds their personal information was affected. So that question is still open.
+
+Is your 401(k) or IRA with Principal? Yes or no, in the comments.
+
+You might think, not my company, not my problem. But think about what those twelve days meant. Your money was invested the whole time. It went up and down with the market. You just couldn't touch it.
+
+For many retirees, December 31st is the deadline for this year's required minimum distribution. Miss it, and the IRS can charge a penalty. Kiplinger told affected savers to contact Principal right away, and to document every attempt.
+
+And this is what worries security experts. A professor at Iowa State told Fortune: "Even the best companies are going to be potentially facing something like this."
+
+So what can you do today? This is not investment advice. These are basic safety steps that Kiplinger and others recommend.
+
+One. Log in and check your balance, your recent transactions, and your contact details.
+Two. Turn on two-factor authentication and account alerts.
+Three. Use a password for your retirement account that you use nowhere else.
+And four. Watch for scammers. Legitimate firms won't ask for your password, your Social Security number, or a verification code to "restore access."
